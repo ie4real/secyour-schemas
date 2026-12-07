@@ -17,6 +17,9 @@ issuance time, and any verifier needs them to interpret proofs.
 | `Passport` | `schemas/Passport.json` | `schemas/Passport.jsonld` |
 | `DrivingLicence` | `schemas/DrivingLicence.json` | `schemas/DrivingLicence.jsonld` |
 | `ProofOfAddress` | `schemas/ProofOfAddress.json` | `schemas/ProofOfAddress.jsonld` |
+| `ProfileContact` (version 2) | `schemas/ProfileContact-v2.json` | `schemas/ProfileContact-v2.jsonld` |
+| `ProfileWork` (version 2) | `schemas/ProfileWork-v2.json` | `schemas/ProfileWork-v2.jsonld` |
+| `ProfileSocial` | `schemas/ProfileSocial.json` | `schemas/ProfileSocial.jsonld` |
 
 Raw URLs (what goes into issuance requests / verifier queries):
 
@@ -39,6 +42,12 @@ https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/Driving
 https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/DrivingLicence.jsonld
 https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProofOfAddress.json
 https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProofOfAddress.jsonld
+https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileContact-v2.json
+https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileContact-v2.jsonld
+https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileWork-v2.json
+https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileWork-v2.jsonld
+https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileSocial.json
+https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileSocial.jsonld
 ```
 
 ## PurchaseReceipt
@@ -63,6 +72,22 @@ rather than editing in place.
 ## Profile credentials
 
 `attestation` is set by the issuer (SecYour), never by the app: `self-declared` values were typed by the user; `partner-verified` were checked by a verification partner.
+
+### Social media handles (versions and a new type)
+
+`ProfileSocial` is a new profile credential. Every claim is optional text (a handle
+or a profile link): `facebook`, `instagram`, `tiktok`, `snapchat`, `x`, plus
+`attestation`.
+
+`ProfileContact` and `ProfileWork` gained claims, so they have a second version
+rather than an edit in place: `ProfileContact-v2` adds `telegram` and `signal`,
+`ProfileWork-v2` adds `linkedin`. Version 1 stays as it is and credentials issued
+under it stay valid. The credential `type` is unchanged (`ProfileContact`,
+`ProfileWork`); only the schema and context URLs differ, and so does the schema
+hash a proof is checked against, so a proof request must name the context of the
+version the credential was issued under. The claim names that already existed
+keep the same vocabulary IRIs in both versions. File naming for later versions:
+`<Type>-v2.json` and `<Type>-v2.jsonld`, as for `PurchaseReceipt` above.
 
 ## Passport
 
