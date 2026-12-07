@@ -1,0 +1,43 @@
+{
+  "@context": [
+    {
+      "@protected": true,
+      "@version": 1.1,
+      "id": "@id",
+      "type": "@type",
+      "ProfileSocial": {
+        "@context": {
+          "@propagate": true,
+          "@protected": true,
+          "secyour-vocab": "urn:uuid:891dbea3-a8ad-4fa0-9e65-6094c86473c0#",
+          "xsd": "http://www.w3.org/2001/XMLSchema#",
+          "facebook": {
+            "@id": "secyour-vocab:facebook",
+            "@type": "xsd:string"
+          },
+          "instagram": {
+            "@id": "secyour-vocab:instagram",
+            "@type": "xsd:string"
+          },
+          "tiktok": {
+            "@id": "secyour-vocab:tiktok",
+            "@type": "xsd:string"
+          },
+          "snapchat": {
+            "@id": "secyour-vocab:snapchat",
+            "@type": "xsd:string"
+          },
+          "x": {
+            "@id": "secyour-vocab:x",
+            "@type": "xsd:string"
+          },
+          "attestation": {
+            "@id": "secyour-vocab:attestation",
+            "@type": "xsd:string"
+          }
+        },
+        "@id": "urn:uuid:7e43055d-8eec-43f8-9afb-968c6b5c0b78"
+      }
+    }
+  ]
+}

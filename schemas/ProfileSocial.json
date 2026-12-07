@@ -1,0 +1,104 @@
+{
+  "$metadata": {
+    "type": "ProfileSocial",
+    "uris": {
+      "jsonLdContext": "https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileSocial.jsonld"
+    },
+    "version": "1.0"
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProfileSocial",
+  "description": "The user's own social media handles or profile links (Facebook, Instagram, TikTok, Snapchat, X). Every network is optional. attestation says who vouches for them: 'self-declared' = typed by the user.",
+  "type": "object",
+  "properties": {
+    "@context": {
+      "type": ["string", "array", "object"]
+    },
+    "id": {
+      "type": "string"
+    },
+    "issuanceDate": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "expirationDate": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "issuer": {
+      "type": ["string", "object"],
+      "format": "uri",
+      "properties": {
+        "id": {
+          "format": "uri",
+          "type": "string"
+        }
+      },
+      "required": ["id"]
+    },
+    "type": {
+      "type": ["string", "array"],
+      "items": {
+        "type": "string"
+      }
+    },
+    "credentialSubject": {
+      "title": "Credential subject",
+      "description": "The person these handles belong to",
+      "type": "object",
+      "properties": {
+        "id": {
+          "title": "Credential subject ID",
+          "description": "DID of the subject",
+          "format": "uri",
+          "type": "string"
+        },
+        "facebook": {
+          "title": "facebook",
+          "description": "Facebook handle or profile link",
+          "type": "string"
+        },
+        "instagram": {
+          "title": "instagram",
+          "description": "Instagram handle or profile link",
+          "type": "string"
+        },
+        "tiktok": {
+          "title": "tiktok",
+          "description": "TikTok handle or profile link",
+          "type": "string"
+        },
+        "snapchat": {
+          "title": "snapchat",
+          "description": "Snapchat username",
+          "type": "string"
+        },
+        "x": {
+          "title": "x",
+          "description": "X handle or profile link",
+          "type": "string"
+        },
+        "attestation": {
+          "title": "attestation",
+          "description": "self-declared | partner-verified | chip-verified",
+          "type": "string"
+        }
+      },
+      "required": ["attestation"]
+    },
+    "credentialSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "format": "uri",
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": ["id", "type"]
+    }
+  },
+  "required": ["@context", "id", "issuanceDate", "issuer", "type", "credentialSubject", "credentialSchema"]
+}
