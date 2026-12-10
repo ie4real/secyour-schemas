@@ -20,6 +20,7 @@ issuance time, and any verifier needs them to interpret proofs.
 | `ProfileContact` (version 2) | `schemas/ProfileContact-v2.json` | `schemas/ProfileContact-v2.jsonld` |
 | `ProfileWork` (version 2) | `schemas/ProfileWork-v2.json` | `schemas/ProfileWork-v2.jsonld` |
 | `ProfileSocial` | `schemas/ProfileSocial.json` | `schemas/ProfileSocial.jsonld` |
+| `Vehicle` | `schemas/Vehicle.json` | `schemas/Vehicle.jsonld` |
 
 Raw URLs (what goes into issuance requests / verifier queries):
 
@@ -48,6 +49,8 @@ https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/Profile
 https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileWork-v2.jsonld
 https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileSocial.json
 https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileSocial.jsonld
+https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/Vehicle.json
+https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/Vehicle.jsonld
 ```
 
 ## PurchaseReceipt
