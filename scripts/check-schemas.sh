@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 status=0
-for f in PurchaseReceipt ProfileIdentity ProfileContact ProfileContact-v2 ProfileWork ProfileWork-v2 ProfileSocial ProfileGovernmentIds VerifiedHuman Passport DrivingLicence ProofOfAddress; do
+for f in PurchaseReceipt ProfileIdentity ProfileContact ProfileContact-v2 ProfileWork ProfileWork-v2 ProfileSocial ProfileGovernmentIds VerifiedHuman VerifiedHuman-v2 Passport DrivingLicence ProofOfAddress; do
   t="${f%-v2}"  # a second version keeps the type name; only the file name and context URL change
   j="schemas/$f.json"; l="schemas/$f.jsonld"
   [ -f "$j" ] && [ -f "$l" ] || { echo "MISSING $f"; status=1; continue; }
