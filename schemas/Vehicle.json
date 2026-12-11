@@ -73,12 +73,12 @@
         },
         "make": {
           "title": "make",
-          "description": "Make, for example Ford. Up to 60 characters.",
+          "description": "Make, for example Ford. Up to 60 characters; the server enforces the limit.",
           "type": "string"
         },
         "model": {
           "title": "model",
-          "description": "Model, for example Focus. Up to 60 characters.",
+          "description": "Model, for example Focus. Up to 60 characters; the server enforces the limit.",
           "type": "string"
         },
         "modelYear": {
@@ -93,12 +93,12 @@
         },
         "registrationCountry": {
           "title": "registrationCountry",
-          "description": "Country of registration, ISO 3166-1 alpha-3, for example IRL",
+          "description": "Country of registration: ISO 3166-1 alpha-3 code in upper case, for example IRL. The server enforces this.",
           "type": "string"
         },
         "ownership": {
           "title": "ownership",
-          "description": "own | finance | lease",
+          "description": "One of own, finance or lease. The server enforces this.",
           "type": "string",
           "enum": [
             "own",
@@ -108,7 +108,7 @@
         },
         "nickname": {
           "title": "nickname",
-          "description": "The user's own name for the vehicle. Up to 40 characters.",
+          "description": "The user's own name for the vehicle. Up to 40 characters; the server enforces the limit.",
           "type": "string"
         },
         "attestation": {
