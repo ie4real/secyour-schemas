@@ -1,0 +1,55 @@
+{
+  "@context": [
+    {
+      "@protected": true,
+      "@version": 1.1,
+      "id": "@id",
+      "type": "@type",
+      "Vehicle": {
+        "@context": {
+          "@propagate": true,
+          "@protected": true,
+          "secyour-vocab": "urn:uuid:de7631f5-613a-431a-a5e4-5368a869006f#",
+          "xsd": "http://www.w3.org/2001/XMLSchema#",
+          "vin": {
+            "@id": "secyour-vocab:vin",
+            "@type": "xsd:string"
+          },
+          "make": {
+            "@id": "secyour-vocab:make",
+            "@type": "xsd:string"
+          },
+          "model": {
+            "@id": "secyour-vocab:model",
+            "@type": "xsd:string"
+          },
+          "modelYear": {
+            "@id": "secyour-vocab:modelYear",
+            "@type": "xsd:integer"
+          },
+          "registrationNumber": {
+            "@id": "secyour-vocab:registrationNumber",
+            "@type": "xsd:string"
+          },
+          "registrationCountry": {
+            "@id": "secyour-vocab:registrationCountry",
+            "@type": "xsd:string"
+          },
+          "ownership": {
+            "@id": "secyour-vocab:ownership",
+            "@type": "xsd:string"
+          },
+          "nickname": {
+            "@id": "secyour-vocab:nickname",
+            "@type": "xsd:string"
+          },
+          "attestation": {
+            "@id": "secyour-vocab:attestation",
+            "@type": "xsd:string"
+          }
+        },
+        "@id": "urn:uuid:938ddd17-8de5-4e31-9eb3-677f2d4167b6"
+      }
+    }
+  ]
+}
