@@ -20,6 +20,7 @@ issuance time, and any verifier needs them to interpret proofs.
 | `ProfileContact` (version 2) | `schemas/ProfileContact-v2.json` | `schemas/ProfileContact-v2.jsonld` |
 | `ProfileWork` (version 2) | `schemas/ProfileWork-v2.json` | `schemas/ProfileWork-v2.jsonld` |
 | `ProfileSocial` | `schemas/ProfileSocial.json` | `schemas/ProfileSocial.jsonld` |
+| `VerifiedHuman` (version 2) | `schemas/VerifiedHuman-v2.json` | `schemas/VerifiedHuman-v2.jsonld` |
 | `Vehicle` | `schemas/Vehicle.json` | `schemas/Vehicle.jsonld` |
 
 Raw URLs (what goes into issuance requests / verifier queries):
@@ -49,6 +50,8 @@ https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/Profile
 https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileWork-v2.jsonld
 https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileSocial.json
 https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/ProfileSocial.jsonld
+https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/VerifiedHuman-v2.json
+https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/VerifiedHuman-v2.jsonld
 https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/Vehicle.json
 https://raw.githubusercontent.com/ie4real/secyour-schemas/master/schemas/Vehicle.jsonld
 ```
@@ -91,6 +94,16 @@ hash a proof is checked against, so a proof request must name the context of the
 version the credential was issued under. The claim names that already existed
 keep the same vocabulary IRIs in both versions. File naming for later versions:
 `<Type>-v2.json` and `<Type>-v2.jsonld`, as for `PurchaseReceipt` above.
+
+## VerifiedHuman
+
+A verification partner confirmed that a live person completed a check on the date
+in `checkedAt`. Claims: `attestation`, `checkedAt` (yyyymmdd, UTC),
+`livenessScore` (0-100) and, from version 2, `livenessMethod`: `passive` (one
+photo) or `active` (movement on prompt), so a verifier can require `active`. No
+image or biometric data is in the credential. Version 1 stays as it is and
+credentials issued under it stay valid; a proof request must name the context of
+the version it asks about.
 
 ## Passport
 
